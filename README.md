@@ -14,7 +14,7 @@
 I’m **Mezbah Uddin**, an Information Technology student at **Ulsan College, South Korea**, working toward a career in software and full-stack development. I enjoy turning everyday problems into useful applications, from the interface people see to the backend logic and data behind it.
 
 - **Education:** Bachelor’s degree in Information Technology · expected June 2027
-- **Building with:** Java, web technologies, backend systems, and databases
+- **Building with:** Java, Spring Boot, web technologies, and MySQL
 - **Exploring:** Kotlin and mobile apps, AI, and better ways to solve problems
 - **Open to:** software internships, learning opportunities, and thoughtful collaboration
 
@@ -49,28 +49,28 @@ A football information prototype with interfaces for fixtures, leagues, teams, n
 </td></tr>
 <tr><td>
 
-### 03 · JavaFX ATM System
+### 03 · Hotel Booking System
 
-**Exploring everyday banking workflows through a desktop application.**
+**From room search to booking confirmation.**
 
-A Java and JavaFX learning project covering authentication, deposits, withdrawals, balance management, and PIN updates.
+A Spring Boot MVC application with guest registration, room search, reservations, and an admin dashboard. Features include booking-date conflict checks, MySQL persistence, and room-image uploads.
 
-<img src="assets/stack-atm.svg" alt="Java, JavaFX" height="28">
+<sub>Java 17 · Spring Boot · Spring Data JPA · MySQL</sub>
 
-<sub>Repository: [ADD VERIFIED JAVAFX ATM REPOSITORY]</sub>
+[Explore the repository ↗](https://github.com/Mezbah143/hotel-booking-system)
 
 </td></tr>
 <tr><td>
 
-### 04 · Arduino Password Door Lock
+### 04 · Food Voting App
 
-**Connecting software logic to a physical access-control prototype.**
+**Add a dish, cast a vote, and see what wins.**
 
-A keypad-based door-lock project combining password input, LCD feedback, and servo control on Arduino.
+A Spring Boot app for adding foods, voting, and ranking results. The winner view handles tied scores and the no-votes state, with MySQL support and an H2 option for demos.
 
-<img src="assets/stack-arduino.svg" alt="Arduino, keypad, LCD, servo" height="28">
+<sub>Java · Spring Boot · MySQL · H2 · Gradle</sub>
 
-<sub>Repository: [ADD VERIFIED ARDUINO REPOSITORY]</sub>
+[Explore the repository ↗](https://github.com/Mezbah143/foodvoting-assignment)
 
 </td></tr>
 </table>
@@ -95,7 +95,7 @@ A keypad-based door-lock project combining password input, LCD feedback, and ser
   <img src="assets/icons/javascript.svg" width="40" height="40" alt="JavaScript">
 </p>
 
-**Backend & databases** · Java Servlets, Apache Tomcat, MySQL
+**Backend & databases** · Spring Boot, Spring Data JPA, Java Servlets, Apache Tomcat, MySQL, H2
 
 <p>
   <img src="assets/icons/java.svg" width="40" height="40" alt="Java Servlets">&nbsp;
@@ -142,7 +142,5 @@ Git · GitHub · IntelliJ IDEA · VS Code · Android Studio · Arduino
 Interested in a project, an internship, or exchanging ideas? I’d love to connect.
 
 **[Portfolio ↗](https://mezbah143.github.io/MyProtfolio/)** &nbsp;·&nbsp; **[Email ↗](mailto:mejbahuddin664094@gmail.com)** &nbsp;·&nbsp; **[GitHub ↗](https://github.com/Mezbah143)**
-
-<sub>LinkedIn: [ADD VERIFIED LINKEDIN PROFILE]</sub>
 
 <p align="right"><img src="https://komarev.com/ghpvc/?username=Mezbah143&amp;color=0891b2&amp;style=flat-square&amp;label=Profile+views" alt="Profile image view counter, not unique visitors"></p>
